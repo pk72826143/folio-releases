@@ -1,0 +1,19 @@
+{
+  "app": "folio",
+  "windows": {
+    "version": "2.8.47",
+    "build": 20847,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.47/Folio-2.8.47-Windows-Update.zip",
+    "sha256": "6ecb11306d61f2841e5025a0374dfb7d41ae9cce30b03822795673bf27b3e19d",
+    "notes": "Migrates Windows in-app updates to GitHub. Existing app features and notes unchanged."
+  },
+  "androidPreview": {
+    "version": "2.8.43",
+    "build": 20843,
+    "versionCode": 37,
+    "packageId": "com.folio.notepad.mobile28.preview",
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/android-preview-2.8.43/Folio-2.8.43-Android-Preview.apk",
+    "sha256": "bc70a64346bda4c8ca30471285d191f0c82b103f0683b0f71e01457d404f3587",
+    "notes": "Migrates Preview updates to GitHub using the existing Preview signer. Original Folio is a separate channel."
+  }
+}
