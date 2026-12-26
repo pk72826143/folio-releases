@@ -1,11 +1,11 @@
 {
   "app": "folio",
   "windows": {
-    "version": "2.8.48",
-    "build": 20848,
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.48/Folio-2.8.48-Windows-Update.zip",
-    "sha256": "730358cac50c64bcba6ed0631cf1b9ed2d661053dd33a2070014b95827fc8d00",
-    "notes": "Graphite Studio redesign for Windows: responsive note workspace, editor, settings, dialogs, existing PDF workspace and motion. Existing update track preserved."
+    "version": "2.8.49",
+    "build": 20849,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.49/Folio-2.8.49-Windows-Update.zip",
+    "sha256": "edf70f12c2c01a7354d722888a62646218ebc89e6512cdd28a1599a7b3814ac1",
+    "notes": "Graphite Studio UI reliability fixes: scrollable tab and formatting controls, responsive library, reachable menus, compact navigation, dialog and custom accent fixes, adaptive PDF panels. Android unchanged."
   },
   "androidPreview": {
     "version": "2.8.44",
