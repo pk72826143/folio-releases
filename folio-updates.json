@@ -1,19 +1,19 @@
 {
   "app": "folio",
   "windows": {
-    "version": "2.8.53",
-    "build": 20853,
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.53/Folio-2.8.53-Windows-Update.zip",
-    "sha256": "d1c27923ff44c91b98e64301b7d5b610e7bae7fa8c36158c8b8d24530df83a14",
-    "notes": "Fix unwanted extra blank lines between copied lines in rich-text apps. Explicit line breaks retain intentional spacing, selections, links, Unicode and inline formatting, with native clipboard support."
+    "version": "2.8.54",
+    "build": 20854,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.54/Folio-2.8.54-Windows-Update.zip",
+    "sha256": "ee33549fb0aa7f6b2b5b17efa6479b8140f2f9f55e164b9ab22fe79a1bf0e443",
+    "notes": "Update the installed Start menu shortcut to the orange feather via a fresh icon path and targeted shell notifications. Retains previous editor and clipboard fixes, pins, existing notes and application identity."
   },
   "androidPreview": {
-    "version": "2.8.48",
-    "build": 20848,
-    "versionCode": 42,
+    "version": "2.8.49",
+    "build": 20849,
+    "versionCode": 43,
     "packageId": "com.folio.notepad.mobile28.preview",
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/android-preview-2.8.48/Folio-2.8.48-Android-Preview.apk",
-    "sha256": "59cd1f0933888c0506021d9b90bd83416da910b4ea6e20db5bbc33895e51c052",
-    "notes": "Animated Glide Capsule navigation, compact rounded new-note button, folder-only related notes, and direct Check for updates in Android Settings. Same Preview signer and existing notes preserved."
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/android-preview-2.8.49/Folio-2.8.49-Android-Preview.apk",
+    "sha256": "637ea9b7d4f1e24f3b54b4489c4ffa730e76f98f9b917d339007657c08802772",
+    "notes": "Search matches visible text and titles instead of hidden formatting, ranks exact and prefix titles first, and displays genuine matching excerpts and accurate counts. Same Preview signer and existing data preserved."
   }
 }
