@@ -8,12 +8,12 @@
     "notes": "Urgent clipboard hotfix: copied note text no longer becomes blank when editing former empty paragraphs. Native clipboard supports plain text and rich HTML, exact line breaks, links and Unicode."
   },
   "androidPreview": {
-    "version": "2.8.46",
-    "build": 20846,
-    "versionCode": 40,
+    "version": "2.8.47",
+    "build": 20847,
+    "versionCode": 41,
     "packageId": "com.folio.notepad.mobile28.preview",
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/android-preview-2.8.46/Folio-2.8.46-Android-Preview.apk",
-    "sha256": "712ce296ae55b18f53a1dc837962e65b7d9b90fa155edae5a2d3c486443fd5f4",
-    "notes": "Writing Focus editor, persistent compact tabs with close and add controls, floating animated keyboard-aware formatting dock, current orange feather adaptive launcher icon. Same Preview signer; original Android and Windows unchanged."
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/android-preview-2.8.47/Folio-2.8.47-Android-Preview.apk",
+    "sha256": "8c9b822a508dd57ea5faef9af67bcd9c2c657311ab9ba6951e5b77966b7ada13",
+    "notes": "Floating editor tool open/close preserves keyboard visibility and text selection; intentional editor tap restores normal input. Folder directory and chosen folder isolate relevant notes; Home All Notes retained. Same Preview signer."
   }
 }
