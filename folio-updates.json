@@ -1,11 +1,11 @@
 {
   "app": "folio",
   "windows": {
-    "version": "2.8.50",
-    "build": 20850,
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.50/Folio-2.8.50-Windows-Update.zip",
-    "sha256": "bbd92ae7c7e1b53bea872a2abd70c6c32d2b64645e0d5c9720fe00b3a448ba09",
-    "notes": "Editor jump-to-bottom, automatic hyperlink paste, Tab completion spacing, responsive cards and dropdowns, compact tabs/status bar, relocated sidebar toggles, app-owned smooth/reduced motion, pointer note reorder and scrolling reliability. Android unchanged."
+    "version": "2.8.51",
+    "build": 20851,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.51/Folio-2.8.51-Windows-Update.zip",
+    "sha256": "4cc11f988a3e06b26f8b5a100d573b78a8b75720306837db5eb43ccac85fe57a",
+    "notes": "Redesigned More menu, Locked Notes unlock dialog, Settings icon and About update card. Tab indentation, exact clipboard line spacing, readable blue hyperlinks, adaptive drag cursor and drag feedback. Android unchanged."
   },
   "androidPreview": {
     "version": "2.8.45",
