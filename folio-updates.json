@@ -8,12 +8,12 @@
     "notes": "Update the installed Start menu shortcut to the orange feather via a fresh icon path and targeted shell notifications. Retains previous editor and clipboard fixes, pins, existing notes and application identity."
   },
   "androidPreview": {
-    "version": "2.8.49",
-    "build": 20849,
-    "versionCode": 43,
+    "version": "2.8.50",
+    "build": 20850,
+    "versionCode": 44,
     "packageId": "com.folio.notepad.mobile28.preview",
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/android-preview-2.8.49/Folio-2.8.49-Android-Preview.apk",
-    "sha256": "637ea9b7d4f1e24f3b54b4489c4ffa730e76f98f9b917d339007657c08802772",
-    "notes": "Search matches visible text and titles instead of hidden formatting, ranks exact and prefix titles first, and displays genuine matching excerpts and accurate counts. Same Preview signer and existing data preserved."
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/android-preview-2.8.50/Folio-2.8.50-Android-Preview.apk",
+    "sha256": "053d6d4e27f270e0c7b5aa5b165e0db1bedf7df03d0f38d2b16a1d261b763f23",
+    "notes": "Glide Capsule floats over naturally scrolling notes and folders instead of clipping content above the bar. Last notes and Settings controls stay reachable; existing UI, search, notes and signer preserved."
   }
 }
