@@ -1,11 +1,11 @@
 {
   "app": "folio",
   "windows": {
-    "version": "2.8.51",
-    "build": 20851,
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.51/Folio-2.8.51-Windows-Update.zip",
-    "sha256": "4cc11f988a3e06b26f8b5a100d573b78a8b75720306837db5eb43ccac85fe57a",
-    "notes": "Redesigned More menu, Locked Notes unlock dialog, Settings icon and About update card. Tab indentation, exact clipboard line spacing, readable blue hyperlinks, adaptive drag cursor and drag feedback. Android unchanged."
+    "version": "2.8.52",
+    "build": 20852,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.52/Folio-2.8.52-Windows-Update.zip",
+    "sha256": "c21098d6a286db827a3b7943fc59f59d7b8b70eb817a648bf6d847f91c57b7b9",
+    "notes": "Urgent clipboard hotfix: copied note text no longer becomes blank when editing former empty paragraphs. Native clipboard supports plain text and rich HTML, exact line breaks, links and Unicode."
   },
   "androidPreview": {
     "version": "2.8.46",
