@@ -8,12 +8,12 @@
     "notes": "Editor jump-to-bottom, automatic hyperlink paste, Tab completion spacing, responsive cards and dropdowns, compact tabs/status bar, relocated sidebar toggles, app-owned smooth/reduced motion, pointer note reorder and scrolling reliability. Android unchanged."
   },
   "androidPreview": {
-    "version": "2.8.44",
-    "build": 20844,
-    "versionCode": 38,
+    "version": "2.8.45",
+    "build": 20845,
+    "versionCode": 39,
     "packageId": "com.folio.notepad.mobile28.preview",
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/android-preview-2.8.44/Folio-2.8.44-Android-Preview.apk",
-    "sha256": "c2a4f90199e5e2790fcfe5374d9e59d01e67497380685e6759b223a39c4ec081",
-    "notes": "Graphite Studio redesign for Android Preview: note library, rich editor, dialogs, keyboard-aware layouts and motion. Same signer and package identity; original Folio unchanged."
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/android-preview-2.8.45/Folio-2.8.45-Android-Preview.apk",
+    "sha256": "2df12d1ce14277571e46745e2d734031e1ed9df9e2bde145db30394991a59c38",
+    "notes": "All Notes home, list/grid, floating create, local date sort, theme-matched dropdowns, compact Find/Rename, corrected editor toolbar, custom UTF-8 file extension export. Same Preview signer; original Android and Windows unchanged."
   }
 }
