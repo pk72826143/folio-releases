@@ -8,12 +8,12 @@
     "notes": "Fix unwanted extra blank lines between copied lines in rich-text apps. Explicit line breaks retain intentional spacing, selections, links, Unicode and inline formatting, with native clipboard support."
   },
   "androidPreview": {
-    "version": "2.8.47",
-    "build": 20847,
-    "versionCode": 41,
+    "version": "2.8.48",
+    "build": 20848,
+    "versionCode": 42,
     "packageId": "com.folio.notepad.mobile28.preview",
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/android-preview-2.8.47/Folio-2.8.47-Android-Preview.apk",
-    "sha256": "8c9b822a508dd57ea5faef9af67bcd9c2c657311ab9ba6951e5b77966b7ada13",
-    "notes": "Floating editor tool open/close preserves keyboard visibility and text selection; intentional editor tap restores normal input. Folder directory and chosen folder isolate relevant notes; Home All Notes retained. Same Preview signer."
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/android-preview-2.8.48/Folio-2.8.48-Android-Preview.apk",
+    "sha256": "59cd1f0933888c0506021d9b90bd83416da910b4ea6e20db5bbc33895e51c052",
+    "notes": "Animated Glide Capsule navigation, compact rounded new-note button, folder-only related notes, and direct Check for updates in Android Settings. Same Preview signer and existing notes preserved."
   }
 }
