@@ -1,11 +1,11 @@
 {
   "app": "folio",
   "windows": {
-    "version": "2.8.57",
-    "build": 20857,
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.57/Folio-2.8.57-Windows-Update.zip",
-    "sha256": "423ca89b6460f9f292ae3eb2b3fba3c3b61fcf8dce163d1a57b785f7beafc64e",
-    "notes": "Unlock a note from its menu to return it to All notes. The Locked notes toolbar adapts to the sidebar width. Library adds a New folder button, an All notes filter and tighter spacing by the scrollbar. List view matches the grid theme in both Library and All notes."
+    "version": "2.8.60",
+    "build": 20860,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.60/Folio-2.8.60-Windows-Update.zip",
+    "sha256": "ffe3838b863382444f1fba23096d914aa45eb9f8c4a052f533fddc9350a14766",
+    "notes": "Includes the compact toolbar and four note scrolling presets. Font sizes apply to selected text, current paragraphs and new typing in empty notes. Settings hover is limited to clickable rows; noninteractive groups stay neutral."
   },
   "androidPreview": {
     "version": "2.8.50",
