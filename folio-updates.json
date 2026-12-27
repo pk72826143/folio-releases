@@ -1,11 +1,11 @@
 {
   "app": "folio",
   "windows": {
-    "version": "2.8.62",
-    "build": 20862,
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.62/Folio-2.8.62-Windows-Update.zip",
-    "sha256": "cf32866f438f19520c05e5c3c2421c5e1a403ce330b54424ef8d10a31b0d2703",
-    "notes": "Ultra-compact adaptive Notes sidebar grid with consistent card height, responsive columns, shorter titles/previews and single-line timestamps. Existing Folio theme, card actions, list view and protected notes remain unchanged."
+    "version": "2.8.63",
+    "build": 20863,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.63/Folio-2.8.63-Windows-Update.zip",
+    "sha256": "4f32d3fc42944bccb2c592a13e157831b2d7d4fbaa38c12a210b111dbceb93ca",
+    "notes": "Right-click Copy for words, links and selections. Adds 11 offline editor fonts and inline download progress in About. Fixes Settings close-button contrast and accidental text selection across menus and controls."
   },
   "androidPreview": {
     "version": "2.8.50",
