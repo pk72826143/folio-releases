@@ -1,11 +1,11 @@
 {
   "app": "folio",
   "windows": {
-    "version": "2.8.61",
-    "build": 20861,
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.61/Folio-2.8.61-Windows-Update.zip",
-    "sha256": "540204618632aa17eeeea48866cf1f29f7885ef2c5f9f504ab2343dc7e32b8c1",
-    "notes": "New theme-aware text, highlight and custom accent color pickers with quick swatches, saturation/brightness, hue, HEX/RGB, color preview and Apply/Cancel. Preserves font sizing, note formatting and Settings clickable-only hover behavior."
+    "version": "2.8.62",
+    "build": 20862,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.62/Folio-2.8.62-Windows-Update.zip",
+    "sha256": "cf32866f438f19520c05e5c3c2421c5e1a403ce330b54424ef8d10a31b0d2703",
+    "notes": "Ultra-compact adaptive Notes sidebar grid with consistent card height, responsive columns, shorter titles/previews and single-line timestamps. Existing Folio theme, card actions, list view and protected notes remain unchanged."
   },
   "androidPreview": {
     "version": "2.8.50",
