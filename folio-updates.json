@@ -1,11 +1,11 @@
 {
   "app": "folio",
   "windows": {
-    "version": "2.8.60",
-    "build": 20860,
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.60/Folio-2.8.60-Windows-Update.zip",
-    "sha256": "ffe3838b863382444f1fba23096d914aa45eb9f8c4a052f533fddc9350a14766",
-    "notes": "Includes the compact toolbar and four note scrolling presets. Font sizes apply to selected text, current paragraphs and new typing in empty notes. Settings hover is limited to clickable rows; noninteractive groups stay neutral."
+    "version": "2.8.61",
+    "build": 20861,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.61/Folio-2.8.61-Windows-Update.zip",
+    "sha256": "540204618632aa17eeeea48866cf1f29f7885ef2c5f9f504ab2343dc7e32b8c1",
+    "notes": "New theme-aware text, highlight and custom accent color pickers with quick swatches, saturation/brightness, hue, HEX/RGB, color preview and Apply/Cancel. Preserves font sizing, note formatting and Settings clickable-only hover behavior."
   },
   "androidPreview": {
     "version": "2.8.50",
