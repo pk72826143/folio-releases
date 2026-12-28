@@ -1,11 +1,11 @@
 {
   "app": "folio",
   "windows": {
-    "version": "2.8.67",
-    "build": 20867,
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.67/Folio-2.8.67-Windows-Update.zip",
-    "sha256": "03f43d48df13c9ee549d8d9b0f659ad4f9ff60031d80cf825e23983a8e1bc7f3",
-    "notes": "Uses a new file opener with the orange feather for Explorer and Default apps. Settings → App & shortcuts → Repair icons refreshes and checks registrations."
+    "version": "2.8.68",
+    "build": 20868,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.68/Folio-2.8.68-Windows-Update.zip",
+    "sha256": "9afcd1d1321683ebe0ffe7e8d5bb7b63c534677401724b74e42c51fd8a999c15",
+    "notes": "Open To-do from the rail beside your notes. Includes local lists, reminders, snooze, repeat, subtasks, a Today widget and opt-in global quick add. Tasks stay on this PC."
   },
   "androidPreview": {
     "version": "2.8.50",
