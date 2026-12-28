@@ -1,11 +1,11 @@
 {
   "app": "folio",
   "windows": {
-    "version": "2.8.68",
-    "build": 20868,
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.68/Folio-2.8.68-Windows-Update.zip",
-    "sha256": "9afcd1d1321683ebe0ffe7e8d5bb7b63c534677401724b74e42c51fd8a999c15",
-    "notes": "Open To-do from the rail beside your notes. Includes local lists, reminders, snooze, repeat, subtasks, a Today widget and opt-in global quick add. Tasks stay on this PC."
+    "version": "2.8.69",
+    "build": 20869,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.69/Folio-2.8.69-Windows-Update.zip",
+    "sha256": "f5d59f845bcd5419e82ab7bb88463ed641f4a1e410afd5726caf74e397f5aa84",
+    "notes": "Graphite To-do controls and frameless reminders with inline snooze. To-do expands when the last note closes. Description editing keeps focus during refreshes."
   },
   "androidPreview": {
     "version": "2.8.50",
