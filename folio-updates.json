@@ -1,11 +1,11 @@
 {
   "app": "folio",
   "windows": {
-    "version": "2.8.70",
-    "build": 20870,
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.70/Folio-2.8.70-Windows-Update.zip",
-    "sha256": "ebcf649343108cc2690ff06f9bc6c4d323fb3111579aefd4897d2a88e9a33222",
-    "notes": "Settings moves to the bottom of the sidebar. Task title and description retain focus while editing. To-do expands to the available workspace when no note editor is open, including Library view."
+    "version": "2.8.71",
+    "build": 20871,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.71/Folio-2.8.71-Windows-Update.zip",
+    "sha256": "0973edff6863f36a7b8812db82f00e0b2e10b3ff8602ec28124812fe22ca5cc8",
+    "notes": "Quick due date choices highlight only the current selection. Settings sits directly below To-do. Task entry uses neutral theme-aware text instead of accent color."
   },
   "androidPreview": {
     "version": "2.8.50",
