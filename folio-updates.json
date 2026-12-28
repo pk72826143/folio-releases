@@ -1,11 +1,11 @@
 {
   "app": "folio",
   "windows": {
-    "version": "2.8.63",
-    "build": 20863,
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.63/Folio-2.8.63-Windows-Update.zip",
-    "sha256": "4f32d3fc42944bccb2c592a13e157831b2d7d4fbaa38c12a210b111dbceb93ca",
-    "notes": "Right-click Copy for words, links and selections. Adds 11 offline editor fonts and inline download progress in About. Fixes Settings close-button contrast and accidental text selection across menus and controls."
+    "version": "2.8.64",
+    "build": 20864,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.64/Folio-2.8.64-Windows-Update.zip",
+    "sha256": "39b5d00b4b9bab09d71be9c5e26b79ca77a1b9b25d41297f1959bbf8e00dc9af",
+    "notes": "Adds Open with Folio in File Explorer and Windows default app support for 22 file types. Go to Settings → App & shortcuts to enable the menu or choose defaults."
   },
   "androidPreview": {
     "version": "2.8.50",
