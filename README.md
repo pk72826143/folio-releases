@@ -4,7 +4,7 @@ Public release packages and update metadata only. App source, signing keys, user
 
 | Channel | Version | Download |
 | --- | --- | --- |
-| Windows | 2.8.71 | [In-app update ZIP](https://github.com/pk72826143/folio-releases/releases/tag/windows-2.8.71) |
+| Windows | 2.8.72 | [In-app update ZIP](https://github.com/pk72826143/folio-releases/releases/tag/windows-2.8.72) |
 | Android Preview | 2.8.50 | [Same-signer Preview APK](https://github.com/pk72826143/folio-releases/releases/tag/android-preview-2.8.50) |
 | Original Android | 2.8.32 | [Legacy release site](https://folio-windows-releases.flatinlet32.chatgpt.site/) — unchanged until original signing key is recovered. |
 
