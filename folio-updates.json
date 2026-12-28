@@ -1,11 +1,11 @@
 {
   "app": "folio",
   "windows": {
-    "version": "2.8.69",
-    "build": 20869,
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.69/Folio-2.8.69-Windows-Update.zip",
-    "sha256": "f5d59f845bcd5419e82ab7bb88463ed641f4a1e410afd5726caf74e397f5aa84",
-    "notes": "Graphite To-do controls and frameless reminders with inline snooze. To-do expands when the last note closes. Description editing keeps focus during refreshes."
+    "version": "2.8.70",
+    "build": 20870,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.70/Folio-2.8.70-Windows-Update.zip",
+    "sha256": "ebcf649343108cc2690ff06f9bc6c4d323fb3111579aefd4897d2a88e9a33222",
+    "notes": "Settings moves to the bottom of the sidebar. Task title and description retain focus while editing. To-do expands to the available workspace when no note editor is open, including Library view."
   },
   "androidPreview": {
     "version": "2.8.50",
