@@ -1,11 +1,11 @@
 {
   "app": "folio",
   "windows": {
-    "version": "2.8.65",
-    "build": 20865,
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.65/Folio-2.8.65-Windows-Update.zip",
-    "sha256": "7b149969b46dfb927377d00f1484869bd6b3bc2d6ad55f48119327893dbf845d",
-    "notes": "Refreshes the feather icon in Windows Default apps and File Explorer. Fixes clipped buttons and shows Enable or Disable based on the actual menu state."
+    "version": "2.8.66",
+    "build": 20866,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.66/Folio-2.8.66-Windows-Update.zip",
+    "sha256": "5c4ccd6bf67f21d2707a29808a9aee2fb2a89d3bc0c6d50853266267a4ee17ea",
+    "notes": "Create, preview, edit text and export DOCX files. Exit Folio fully once after updating and reopen to finish the orange feather launcher icon change."
   },
   "androidPreview": {
     "version": "2.8.50",
