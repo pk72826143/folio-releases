@@ -8,12 +8,12 @@
     "notes": "Swipe right to dismiss a reminder without selecting text. Right-click or use the three-dot task menu to edit, complete, pin, schedule, move or delete tasks with Undo."
   },
   "androidPreview": {
-    "version": "2.8.50",
-    "build": 20850,
-    "versionCode": 44,
+    "version": "2.8.51",
+    "build": 20851,
+    "versionCode": 45,
     "packageId": "com.folio.notepad.mobile28.preview",
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/android-preview-2.8.50/Folio-2.8.50-Android-Preview.apk",
-    "sha256": "053d6d4e27f270e0c7b5aa5b165e0db1bedf7df03d0f38d2b16a1d261b763f23",
-    "notes": "Glide Capsule floats over naturally scrolling notes and folders instead of clipping content above the bar. Last notes and Settings controls stay reachable; existing UI, search, notes and signer preserved."
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/android-preview-2.8.51/Folio-2.8.51-Android-Preview.apk",
+    "sha256": "7b4a7c809946aed2f075072587b98200b1914d6fd2b93731549baa00c8ac49dc",
+    "notes": "New To-do workspace in the center of the Glide Capsule, with task lists, quick-add, due dates, recurring reminders, pinning, priority, contextual actions and Undo. Same Preview signer; tasks are stored locally."
   }
 }
