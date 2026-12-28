@@ -1,11 +1,11 @@
 {
   "app": "folio",
   "windows": {
-    "version": "2.8.71",
-    "build": 20871,
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.71/Folio-2.8.71-Windows-Update.zip",
-    "sha256": "0973edff6863f36a7b8812db82f00e0b2e10b3ff8602ec28124812fe22ca5cc8",
-    "notes": "Quick due date choices highlight only the current selection. Settings sits directly below To-do. Task entry uses neutral theme-aware text instead of accent color."
+    "version": "2.8.72",
+    "build": 20872,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.72/Folio-2.8.72-Windows-Update.zip",
+    "sha256": "b6ccac6e2c437f2f573f7921bc8c941aa005113b724b8cbd5319a3540ed4d282",
+    "notes": "Swipe right to dismiss a reminder without selecting text. Right-click or use the three-dot task menu to edit, complete, pin, schedule, move or delete tasks with Undo."
   },
   "androidPreview": {
     "version": "2.8.50",
