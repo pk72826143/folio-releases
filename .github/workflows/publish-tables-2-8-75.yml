@@ -1,0 +1,38 @@
+name: Publish Folio table editing
+on:
+  push:
+    branches: ['publish/tables-2.8.75-2.8.52']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'pk72826143/folio-releases'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Verify both builds and publish versioned releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: pk72826143/folio-releases
+          COMMIT: ${{ github.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(gh api repos/$GH_REPO/commits/main --jq .sha)" = '1b5adf7dce361bcb6b41e75867bf3a2af3c4cd43'
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GH_REPO/$COMMIT/Folio-2.8.75-Windows-Update.zip" -o Folio-2.8.75-Windows-Update.zip
+          echo "5ae869118ea3fa1ede14741d7c04a46677be9f99e5cb1a4eb8bc3e8b42eaf109  Folio-2.8.75-Windows-Update.zip" | sha256sum -c -
+          unzip -tq Folio-2.8.75-Windows-Update.zip
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GH_REPO/$COMMIT/Folio-2.8.52-Android-Preview.apk" -o Folio-2.8.52-Android-Preview.apk
+          echo "ab705462f46ba99a9deb80bb9b4d7429b202ebd77f7787cb572ffd02462c1d5f  Folio-2.8.52-Android-Preview.apk" | sha256sum -c -
+          unzip -tq Folio-2.8.52-Android-Preview.apk
+          test "$(unzip -p Folio-2.8.75-Windows-Update.zip package.json | jq -r .version)" = 2.8.75
+          if ! gh release view windows-2.8.75 >/dev/null 2>&1; then
+            gh release create windows-2.8.75 Folio-2.8.75-Windows-Update.zip --target 1b5adf7dce361bcb6b41e75867bf3a2af3c4cd43 --title 'Folio 2.8.75 for Windows' --notes 'Right-click a table cell or use the table icon to insert and delete rows and columns in formatted notes. Confirm before deleting populated cells. Ctrl+Z undoes changes.'
+          fi
+          gh release download windows-2.8.75 --pattern 'Folio-2.8.75-Windows-Update.zip' --dir verify
+          echo "5ae869118ea3fa1ede14741d7c04a46677be9f99e5cb1a4eb8bc3e8b42eaf109  verify/Folio-2.8.75-Windows-Update.zip" | sha256sum -c -
+          if ! gh release view android-preview-2.8.52 >/dev/null 2>&1; then
+            gh release create android-preview-2.8.52 Folio-2.8.52-Android-Preview.apk --target 1b5adf7dce361bcb6b41e75867bf3a2af3c4cd43 --title 'Folio 2.8.52 for Android Preview' --notes 'Tap a cell and choose Edit table or use the table icon to insert and delete rows and columns. Improved selection of empty cells. Same Preview signing certificate.'
+          fi
+          gh release download android-preview-2.8.52 --pattern 'Folio-2.8.52-Android-Preview.apk' --dir verify
+          echo "ab705462f46ba99a9deb80bb9b4d7429b202ebd77f7787cb572ffd02462c1d5f  verify/Folio-2.8.52-Android-Preview.apk" | sha256sum -c -
