@@ -1,19 +1,19 @@
 {
   "app": "folio",
   "windows": {
-    "version": "2.8.75",
-    "build": 20875,
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.75/Folio-2.8.75-Windows-Update.zip",
-    "sha256": "5ae869118ea3fa1ede14741d7c04a46677be9f99e5cb1a4eb8bc3e8b42eaf109",
-    "notes": "Right-click a table cell or use the table icon to insert and delete rows and columns in formatted notes. Confirm before deleting populated cells. Ctrl+Z undoes changes."
+    "version": "2.8.76",
+    "build": 20876,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.76/Folio-2.8.76-Windows-Update.zip",
+    "sha256": "c9247c3898c27beec3b10d6e97a7bf8a219d0dc4b5d8d0794439b87f7b653e92",
+    "notes": "Select a cell and drag the corner to resize the table or the edge handles to adjust a row or column. Use Edit table to reset sizing. Update both devices before syncing resized tables to avoid seeing formatting markers in older versions."
   },
   "androidPreview": {
-    "version": "2.8.52",
-    "build": 20852,
-    "versionCode": 46,
+    "version": "2.8.53",
+    "build": 20853,
+    "versionCode": 47,
     "packageId": "com.folio.notepad.mobile28.preview",
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/android-preview-2.8.52/Folio-2.8.52-Android-Preview.apk",
-    "sha256": "ab705462f46ba99a9deb80bb9b4d7429b202ebd77f7787cb572ffd02462c1d5f",
-    "notes": "Tap a cell and choose Edit table or use the table icon to insert and delete rows and columns. Improved selection of empty cells. Same Preview signing certificate."
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/android-preview-2.8.53/Folio-2.8.53-Android-Preview.apk",
+    "sha256": "7e14843edcd198eaf2a2f383672eb403f347a88a997a702d26bd9f1fba9ede09",
+    "notes": "Select a cell and drag the corner to resize the table or the edge handles to adjust a row or column. Use Edit table to reset sizing. Update both devices before syncing resized tables to avoid seeing formatting markers in older versions."
   }
 }
