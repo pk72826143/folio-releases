@@ -1,11 +1,11 @@
 {
   "app": "folio",
   "windows": {
-    "version": "2.8.73",
-    "build": 20873,
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.73/Folio-2.8.73-Windows-Update.zip",
-    "sha256": "505989d0cfc541eaf4a49cd59126167d312359aab09d8a88fe9099220eefb495",
-    "notes": "Quick-add clears after saving; refined Inter typography; removed AMOLED panel override; theme-matched To-do settings switches."
+    "version": "2.8.74",
+    "build": 20874,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.74/Folio-2.8.74-Windows-Update.zip",
+    "sha256": "a9a1842873b5d63e55a2d7e9555798c7f0cd9af0e11ec68d97e25fbba329e386",
+    "notes": "Fixed native task save acknowledgements so successful creations clear the quick-add title and failed saves retain the draft."
   },
   "androidPreview": {
     "version": "2.8.51",
