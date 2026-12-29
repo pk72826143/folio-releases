@@ -1,19 +1,19 @@
 {
   "app": "folio",
   "windows": {
-    "version": "2.8.74",
-    "build": 20874,
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.74/Folio-2.8.74-Windows-Update.zip",
-    "sha256": "a9a1842873b5d63e55a2d7e9555798c7f0cd9af0e11ec68d97e25fbba329e386",
-    "notes": "Fixed native task save acknowledgements so successful creations clear the quick-add title and failed saves retain the draft."
+    "version": "2.8.75",
+    "build": 20875,
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/windows-2.8.75/Folio-2.8.75-Windows-Update.zip",
+    "sha256": "5ae869118ea3fa1ede14741d7c04a46677be9f99e5cb1a4eb8bc3e8b42eaf109",
+    "notes": "Right-click a table cell or use the table icon to insert and delete rows and columns in formatted notes. Confirm before deleting populated cells. Ctrl+Z undoes changes."
   },
   "androidPreview": {
-    "version": "2.8.51",
-    "build": 20851,
-    "versionCode": 45,
+    "version": "2.8.52",
+    "build": 20852,
+    "versionCode": 46,
     "packageId": "com.folio.notepad.mobile28.preview",
-    "url": "https://github.com/pk72826143/folio-releases/releases/download/android-preview-2.8.51/Folio-2.8.51-Android-Preview.apk",
-    "sha256": "7b4a7c809946aed2f075072587b98200b1914d6fd2b93731549baa00c8ac49dc",
-    "notes": "New To-do workspace in the center of the Glide Capsule, with task lists, quick-add, due dates, recurring reminders, pinning, priority, contextual actions and Undo. Same Preview signer; tasks are stored locally."
+    "url": "https://github.com/pk72826143/folio-releases/releases/download/android-preview-2.8.52/Folio-2.8.52-Android-Preview.apk",
+    "sha256": "ab705462f46ba99a9deb80bb9b4d7429b202ebd77f7787cb572ffd02462c1d5f",
+    "notes": "Tap a cell and choose Edit table or use the table icon to insert and delete rows and columns. Improved selection of empty cells. Same Preview signing certificate."
   }
 }
